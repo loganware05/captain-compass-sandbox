@@ -1,5 +1,5 @@
 {
-  "skill_count": 47,
+  "skill_count": 53,
   "skills": {
     "accessibility-review": {
       "content_hash": "1bc05cf1b3b769ac134964c94d95b649c86b21ea8056beb9c93e57002d737990",
@@ -27,6 +27,15 @@
         "carry_over_from": null
       },
       "skill_inode_id": "skl-629843a00d054a9b"
+    },
+    "bend-formal-verification": {
+      "content_hash": "d0f66e9c02fbc7598c4a696c3ce567deca1e37abd93fa0eba7eb0498db06a4d3",
+      "lifecycle_stage": "AVAILABLE_SKILL",
+      "reputation": {
+        "captain_approved": false,
+        "carry_over_from": null
+      },
+      "skill_inode_id": "skl-d0f66e9c02fbc759"
     },
     "bounded-autonomy": {
       "content_hash": "eac6a0975794fb2cc8b34c3e0fdf5334d14cbae446482045df39edffd3a18269",
@@ -74,13 +83,13 @@
       "skill_inode_id": "skl-b8728f538dccc387"
     },
     "compass-evaluator": {
-      "content_hash": "8ee88506b10177635ddb8c9ffca9937de638f58f7007ce89c1c44e9bb36cdbac",
+      "content_hash": "70acbe5451875f525f96f900aaadb298cb031168088ba5a53b9395005019bc5c",
       "lifecycle_stage": "AVAILABLE_SKILL",
       "reputation": {
-        "captain_approved": false,
-        "carry_over_from": null
+        "captain_approved": true,
+        "carry_over_from": "skl-8ee88506b1017763"
       },
-      "skill_inode_id": "skl-8ee88506b1017763"
+      "skill_inode_id": "skl-70acbe5451875f52"
     },
     "context-inodes": {
       "content_hash": "f217f73c439524ad3ea6536900a7b39b892eb695ec0874374147a611237bae6a",
@@ -99,6 +108,15 @@
         "carry_over_from": null
       },
       "skill_inode_id": "skl-60efbca38f87bd82"
+    },
+    "design-before-plan": {
+      "content_hash": "a36053ba883864b58d1f8b4e7818646ddbcd01ac512fb78902d560cd9dd33dcc",
+      "lifecycle_stage": "AVAILABLE_SKILL",
+      "reputation": {
+        "captain_approved": false,
+        "carry_over_from": null
+      },
+      "skill_inode_id": "skl-a36053ba883864b5"
     },
     "docker-cloud": {
       "content_hash": "f05a256f8afce73ca5ea64440edc83c3cb6359ab3ddf4b9d7e3a7a87a96cd9ec",
@@ -128,13 +146,13 @@
       "skill_inode_id": "skl-d1085cced82b23cb"
     },
     "experience-routing": {
-      "content_hash": "bceb9b9cf1bd96c39706860ee8d8c57b942d1eec7e6e22a088a822acac82fc30",
+      "content_hash": "4fdd1bd25719f69dcca3bf1ea082cb640caee58f5301d5343e4fe159f524a080",
       "lifecycle_stage": "AVAILABLE_SKILL",
       "reputation": {
-        "captain_approved": false,
-        "carry_over_from": null
+        "captain_approved": true,
+        "carry_over_from": "skl-923d3882d36f42e3"
       },
-      "skill_inode_id": "skl-bceb9b9cf1bd96c3"
+      "skill_inode_id": "skl-4fdd1bd25719f69d"
     },
     "experience-skill-training": {
       "content_hash": "14b49d94b8854e156be99d10cceac2765fe7bfaadb13b77073f5de6c482773f2",
@@ -154,14 +172,23 @@
       },
       "skill_inode_id": "skl-c3af27a5d076a78d"
     },
-    "github-integration": {
-      "content_hash": "e0500739c3347b582b04dae80ee1c043aedb7960b9093cb6729dd021d2ef5c1e",
-      "lifecycle_stage": "PROVEN_SKILL",
+    "finishing-a-development-branch": {
+      "content_hash": "8a9c47e2379c6e14a28bd9b06d4653e7afef185cbb3a16562d932e575d678316",
+      "lifecycle_stage": "AVAILABLE_SKILL",
       "reputation": {
         "captain_approved": false,
         "carry_over_from": null
       },
-      "skill_inode_id": "skl-e0500739c3347b58"
+      "skill_inode_id": "skl-8a9c47e2379c6e14"
+    },
+    "github-integration": {
+      "content_hash": "d32bd4b282697bd07369d80a85521c2844322f5c7970e5ebc13f400060dea6d2",
+      "lifecycle_stage": "PROVEN_SKILL",
+      "reputation": {
+        "captain_approved": true,
+        "carry_over_from": "skl-e0500739c3347b58"
+      },
+      "skill_inode_id": "skl-d32bd4b282697bd0"
     },
     "goose-agent-orchestration": {
       "content_hash": "dbd0a8e3cbc3c90ee0aab59a7db9f04d6016f19d4eaf73e05fa528b6adecd15e",
@@ -280,6 +307,15 @@
       },
       "skill_inode_id": "skl-59b305facf98cb26"
     },
+    "post-merge-wave-continue": {
+      "content_hash": "5a7d3b393e511cfae086349519f67e0b9f5432dc7ec128a13ffc99ed0626dd5a",
+      "lifecycle_stage": "AVAILABLE_SKILL",
+      "reputation": {
+        "captain_approved": false,
+        "carry_over_from": null
+      },
+      "skill_inode_id": "skl-5a7d3b393e511cfa"
+    },
     "postgres-prisma": {
       "content_hash": "0de818f5ad26ca03a6c722b65329e8627838b88d1586ebb3eaa7dc8d7c21360e",
       "lifecycle_stage": "PROVEN_SKILL",
@@ -308,13 +344,13 @@
       "skill_inode_id": "skl-13816078aeefcb48"
     },
     "pull-request-preparation": {
-      "content_hash": "3aa00c2d28085eaafa70578213e34a6205cc613862191684b456f6f06cd88658",
+      "content_hash": "9ee372f6e16cd880d54db2c7fff15b20a1e2fcdca04d7244cf40fee239b1b120",
       "lifecycle_stage": "PROVEN_SKILL",
       "reputation": {
-        "captain_approved": false,
-        "carry_over_from": null
+        "captain_approved": true,
+        "carry_over_from": "skl-3aa00c2d28085eaa"
       },
-      "skill_inode_id": "skl-3aa00c2d28085eaa"
+      "skill_inode_id": "skl-9ee372f6e16cd880"
     },
     "python-ml": {
       "content_hash": "e4532dbe2af2481716f96529c84d169fd5b167e85c2d5993650d3283aa8b8dcc",
@@ -397,6 +433,15 @@
       },
       "skill_inode_id": "skl-9876b235a02a8cc8"
     },
+    "subagent-driven-development": {
+      "content_hash": "83126528fa605e43aad4c96f68d8050e2e0654e2abfec3bfc900ca9eb6f3f4c7",
+      "lifecycle_stage": "AVAILABLE_SKILL",
+      "reputation": {
+        "captain_approved": false,
+        "carry_over_from": null
+      },
+      "skill_inode_id": "skl-83126528fa605e43"
+    },
     "technology-intelligence-live": {
       "content_hash": "e2750e26c1e75fd010ad225af29ba7e7b68bd10d8421ab259ec34d049bde9afa",
       "lifecycle_stage": "AVAILABLE_SKILL",
@@ -414,6 +459,15 @@
         "carry_over_from": null
       },
       "skill_inode_id": "skl-c762380bfac3769c"
+    },
+    "verification-before-completion": {
+      "content_hash": "95fdaf1b9acc836f12653e9d390a17997dc43d27fa54e8051c143b32489b1c6e",
+      "lifecycle_stage": "AVAILABLE_SKILL",
+      "reputation": {
+        "captain_approved": false,
+        "carry_over_from": null
+      },
+      "skill_inode_id": "skl-95fdaf1b9acc836f"
     },
     "worktree-orchestration": {
       "content_hash": "b3a836914db119b819944dd52075b237829e3cd3426c94ce9045c2193dadab6b",

@@ -22,10 +22,17 @@ routing improvements based on historical outcomes.
 
    ```bash
    $CONTROL/scripts/propose-experience-routing.sh \
-     --experiences tests/fixtures/experience/contact-counter.json
+     --experiences tests/fixtures/experience/contact-counter.json \
+     --attempts attempt-bitcoin-phase1-intake-card
    ```
 
+   `--attempts` is optional and **citation-only** (`based_on_attempts`); it never
+   changes skill deltas or matcher weight suggestions.
+
 3. Confirm `auto_apply` is `false` and `captain_approved` is `false` by default.
+   Optionally record a SIM-style attempt via `northstar attempts append` (requires
+   `COMPASS_ATTEMPTS_ENABLED=1`) so rationale → prediction → outcome is retained
+   without applying weights.
 4. Present skill confidence deltas and weight suggestions to the Captain.
 5. To apply weights (Milestone 4 Level 3), Captain sets `captain_approved: true`
    on the proposal JSON, then use Skill `bounded-autonomy` /
